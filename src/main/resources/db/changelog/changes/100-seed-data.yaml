@@ -1,0 +1,60 @@
+databaseChangeLog:
+  - changeSet:
+      id: 100-1
+      author: samir-gulmaliyev
+      context: dev
+      changes:
+        - sql:
+            sql: |
+              INSERT INTO departments (name, location, phone) VALUES
+                ('Backend Engineering', 'Baku HQ - Floor 4', '+994124000001'),
+                ('Data & AI', 'Baku HQ - Floor 5', '+994124000002'),
+                ('Product & QA', 'Baku HQ - Floor 3', '+994124000003');
+
+              INSERT INTO employees (name, surname, salary, department_id) VALUES
+                ('Orxan', 'Aliyev', 1800.00, 1),
+                ('Nigar', 'Huseynova', 2200.00, 1),
+                ('Tural', 'Mammadov', 1500.00, 1),
+                ('Aysel', 'Kazimova', 2500.00, 1),
+                ('Elnur', 'Quliyev', 2100.00, 2),
+                ('Leyla', 'Rzayeva', 2400.00, 2),
+                ('Kamran', 'Hasanov', 1900.00, 2),
+                ('Sabina', 'Jafarova', 1600.00, 3),
+                ('Murad', 'Abbasov', 1750.00, 3),
+                ('Zehra', 'Ismayilova', 1950.00, 3);
+
+              INSERT INTO courses (title, credit, teacher, capacity) VALUES
+                ('Spring Boot Intensive', 6, 'Rashad Karimov', 1),
+                ('PostgreSQL Internals', 5, 'Farid Aliyev', 30),
+                ('Distributed Systems', 6, 'Nermin Babayeva', 25),
+                ('Docker & Kubernetes', 4, 'Vusal Huseynov', 30),
+                ('System Design', 5, 'Elvin Mammadov', 20);
+
+              INSERT INTO students (name, surname, age) VALUES
+                ('Rashad', 'Safarov', 21),
+                ('Gunel', 'Mahmudova', 22),
+                ('Ilkin', 'Niftaliyev', 20),
+                ('Fidan', 'Hajiyeva', 23),
+                ('Cavid', 'Veliyev', 21),
+                ('Aynur', 'Mirzayeva', 22),
+                ('Vaqif', 'Suleymanov', 24),
+                ('Narmin', 'Eliyev', 20),
+                ('Rauf', 'Taghiyev', 23),
+                ('Leman', 'Xelilova', 21);
+
+              INSERT INTO authors (name, surname, country) VALUES
+                ('Craig', 'Walls', 'USA'),
+                ('Martin', 'Kleppmann', 'UK'),
+                ('Vlad', 'Mihalcea', 'Romania'),
+                ('Joshua', 'Bloch', 'USA'),
+                ('Samir', 'Gulmaliyev', 'Azerbaijan');
+
+              INSERT INTO books (title, price, page_count) VALUES
+                ('Spring in Action', 45.00, 520),
+                ('Designing Data-Intensive Applications', 55.00, 616),
+                ('High-Performance Java Persistence', 49.99, 430),
+                ('Effective Java', 42.00, 416),
+                ('Java Concurrency in Practice', 39.50, 384),
+                ('PostgreSQL Query Optimization', 35.00, 310),
+                ('Clean Architecture', 38.00, 432),
+                ('Microservices Patterns', 47.50, 520);

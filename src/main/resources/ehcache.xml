@@ -1,0 +1,64 @@
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns="http://www.ehcache.org/v3"
+        xsi:schemaLocation="http://www.ehcache.org/v3 http://www.ehcache.org/schema/ehcache-core-3.0.xsd">
+
+    <cache-template name="default-template">
+        <resources>
+            <heap unit="entries">1000</heap>
+        </resources>
+    </cache-template>
+
+    <cache alias="default-query-results-region" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">5</ttl>
+        </expiry>
+    </cache>
+
+    <cache alias="default-update-timestamps-region" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">15</ttl>
+        </expiry>
+    </cache>
+
+    <cache alias="departments" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">10</ttl>
+        </expiry>
+    </cache>
+
+    <cache alias="courses" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">10</ttl>
+        </expiry>
+    </cache>
+
+    <cache alias="authors" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">10</ttl>
+        </expiry>
+    </cache>
+
+    <cache alias="books" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">2</ttl>
+        </expiry>
+    </cache>
+
+    <cache alias="author-books" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">5</ttl>
+        </expiry>
+    </cache>
+
+    <cache alias="author-authorBooks" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">5</ttl>
+        </expiry>
+    </cache>
+
+    <cache alias="book-authorBooks" uses-template="default-template">
+        <expiry>
+            <ttl unit="minutes">5</ttl>
+        </expiry>
+    </cache>
+</config>
